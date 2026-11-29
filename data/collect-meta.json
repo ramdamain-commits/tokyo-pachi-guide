@@ -1,5 +1,5 @@
 {
-  "lastSuccessAt": "2026-11-23T06:00:04+09:00",
+  "lastSuccessAt": "2026-11-30T06:01:02+09:00",
   "months": [
     "2026-11",
     "2026-12"
@@ -11,7 +11,7 @@
     "minrepoMatched": null
   },
   "counts": {
-    "events": 289,
+    "events": 487,
     "history": 0
   }
 }

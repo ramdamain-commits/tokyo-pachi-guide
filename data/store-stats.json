@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "stats": {
     "dmm:721": {
       "baseline": null,
@@ -1649,6 +1649,69 @@
       }
     },
     "dmm:11": {
+      "baseline": null,
+      "busyPct": null,
+      "ruleEffects": [],
+      "lift": {
+        "g": null,
+        "samai": null
+      }
+    },
+    "dmm:609": {
+      "baseline": null,
+      "busyPct": null,
+      "ruleEffects": [],
+      "lift": {
+        "g": null,
+        "samai": null
+      }
+    },
+    "dmm:88": {
+      "baseline": null,
+      "busyPct": null,
+      "ruleEffects": [],
+      "lift": {
+        "g": null,
+        "samai": null
+      }
+    },
+    "dmm:779": {
+      "baseline": null,
+      "busyPct": null,
+      "ruleEffects": [],
+      "lift": {
+        "g": null,
+        "samai": null
+      }
+    },
+    "dmm:417": {
+      "baseline": null,
+      "busyPct": null,
+      "ruleEffects": [],
+      "lift": {
+        "g": null,
+        "samai": null
+      }
+    },
+    "dmm:663": {
+      "baseline": null,
+      "busyPct": null,
+      "ruleEffects": [],
+      "lift": {
+        "g": null,
+        "samai": null
+      }
+    },
+    "dmm:938": {
+      "baseline": null,
+      "busyPct": null,
+      "ruleEffects": [],
+      "lift": {
+        "g": null,
+        "samai": null
+      }
+    },
+    "dmm:1000": {
       "baseline": null,
       "busyPct": null,
       "ruleEffects": [],

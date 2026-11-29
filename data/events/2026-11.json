@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "generatedAt": "2026-11-23T06:00:04+09:00",
+  "generatedAt": "2026-11-30T06:01:02+09:00",
   "events": [
     {
       "id": "2026-11-01|dmm:1018|スロパチステーション|スロぱちガール来店PS",
@@ -18137,7 +18137,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18173,7 +18173,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18209,7 +18209,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18245,7 +18245,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18281,7 +18281,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18317,7 +18317,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18353,7 +18353,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18389,7 +18389,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18425,7 +18425,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18461,7 +18461,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18497,7 +18497,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18533,7 +18533,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18569,7 +18569,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18605,7 +18605,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18641,7 +18641,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18677,7 +18677,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18713,7 +18713,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18749,7 +18749,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18785,7 +18785,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18821,7 +18821,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18857,7 +18857,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18893,7 +18893,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18929,7 +18929,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -18965,7 +18965,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19001,7 +19001,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19037,7 +19037,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19073,7 +19073,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19109,7 +19109,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19145,7 +19145,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19181,7 +19181,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19217,7 +19217,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19253,7 +19253,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19289,7 +19289,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19325,7 +19325,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19361,7 +19361,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19397,7 +19397,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19433,7 +19433,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19469,7 +19469,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19505,7 +19505,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19541,7 +19541,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19577,7 +19577,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19613,7 +19613,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19649,7 +19649,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19685,7 +19685,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19721,7 +19721,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19757,7 +19757,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19793,7 +19793,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19829,7 +19829,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19865,7 +19865,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19901,7 +19901,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19937,7 +19937,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -19973,7 +19973,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20009,7 +20009,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20045,7 +20045,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20081,7 +20081,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20117,7 +20117,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20153,7 +20153,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20189,7 +20189,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20225,7 +20225,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20261,7 +20261,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20297,7 +20297,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20333,7 +20333,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20369,7 +20369,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20405,7 +20405,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20441,7 +20441,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20477,7 +20477,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20513,7 +20513,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20549,7 +20549,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20585,7 +20585,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20621,7 +20621,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20657,7 +20657,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20693,7 +20693,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20729,7 +20729,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20765,7 +20765,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20801,7 +20801,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20837,7 +20837,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20873,7 +20873,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20909,7 +20909,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20945,7 +20945,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -20981,7 +20981,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21017,7 +21017,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21053,7 +21053,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21089,7 +21089,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21125,7 +21125,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21161,7 +21161,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21197,7 +21197,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21233,7 +21233,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21269,7 +21269,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21305,7 +21305,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21341,7 +21341,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21377,7 +21377,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21413,7 +21413,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21449,7 +21449,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21485,7 +21485,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21521,7 +21521,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21557,7 +21557,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21593,7 +21593,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21629,7 +21629,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21665,7 +21665,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21701,7 +21701,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21737,7 +21737,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21773,7 +21773,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21809,7 +21809,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21845,7 +21845,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21881,7 +21881,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21917,7 +21917,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21953,7 +21953,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -21989,7 +21989,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22025,7 +22025,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22061,7 +22061,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22097,7 +22097,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22133,7 +22133,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22169,7 +22169,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22205,7 +22205,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22241,7 +22241,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22277,7 +22277,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22313,7 +22313,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22349,7 +22349,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22385,7 +22385,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22421,7 +22421,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22457,7 +22457,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22493,7 +22493,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22529,7 +22529,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22565,7 +22565,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22601,7 +22601,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22637,7 +22637,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22673,7 +22673,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22709,7 +22709,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22745,7 +22745,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22781,7 +22781,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22817,7 +22817,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22853,7 +22853,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22889,7 +22889,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22925,7 +22925,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22961,7 +22961,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -22997,7 +22997,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23033,7 +23033,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23069,7 +23069,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23105,7 +23105,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23141,7 +23141,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23177,7 +23177,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23213,7 +23213,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23249,7 +23249,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23285,7 +23285,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23321,7 +23321,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23357,7 +23357,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23398,16 +23398,16 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/102",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
     {
-      "id": "2026-11-30|dmm:111|パチ＆スロ必勝本|天下無双滅",
+      "id": "2026-11-30|dmm:111|パチ＆スロ必勝本|天誅～灼＆閃＆斬～",
       "date": "2026-11-30",
       "venue": "dmm:111",
       "media": "パチ＆スロ必勝本",
-      "title": "天下無双滅",
+      "title": "天誅～灼＆閃＆斬～",
       "anniversary": false,
       "group": "unrated",
       "score": 0,
@@ -23434,7 +23434,7 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/111",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -23470,7 +23470,7 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/12231",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -23506,7 +23506,7 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/12606",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -23542,7 +23542,7 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/13347",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -23578,7 +23578,7 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/169",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -23614,7 +23614,7 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/332",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -23650,7 +23650,7 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/332",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -23686,7 +23686,7 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/332",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -23722,7 +23722,7 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/364",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -23758,7 +23758,7 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/411",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -23794,7 +23794,7 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/456",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -23830,7 +23830,7 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/527",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -23866,7 +23866,43 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/648",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30|dmm:685||南こうめ",
+      "date": "2026-11-30",
+      "venue": "dmm:685",
+      "media": null,
+      "title": "南こうめ",
+      "anniversary": false,
+      "group": "unrated",
+      "score": 0,
+      "points": {
+        "mediaG": null,
+        "mediaSamai": null,
+        "venueG": null,
+        "venueSamai": null,
+        "busy": null,
+        "overlap": 0
+      },
+      "evidence": [
+        "同日のほかの予定なし"
+      ],
+      "missing": [
+        "mediaG",
+        "mediaSamai",
+        "venueG",
+        "venueSamai",
+        "busy"
+      ],
+      "frozen": false,
+      "outcome": null,
+      "sources": [
+        {
+          "url": "https://p-town.dmm.com/shops/tokyo/685",
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -23902,7 +23938,7 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/853",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     },
@@ -23938,7 +23974,7 @@
       "sources": [
         {
           "url": "https://p-town.dmm.com/shops/tokyo/853",
-          "checkedAt": "2026-11-23"
+          "checkedAt": "2026-11-30"
         }
       ]
     }

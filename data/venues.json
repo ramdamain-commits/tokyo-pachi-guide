@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "venues": {
     "dmm:721": {
       "name": "ジャラン水元店",
@@ -420,7 +420,7 @@
       "minrepoCheckedAt": null
     },
     "dmm:786": {
-      "name": "PIA八王子",
+      "name": "PIA八王子店",
       "address": "東京都八王子市旭町5-1",
       "municipality": "八王子市",
       "area": "八王子市",
@@ -2021,6 +2021,83 @@
       "area": "秋葉原",
       "storeId": "cyber-akihabara",
       "dmmShopId": "11",
+      "minrepoTag": null,
+      "x": null,
+      "minrepoCheckedAt": null
+    },
+    "dmm:609": {
+      "name": "ミリオン東武練馬店スロット館",
+      "address": "東京都練馬区北町2-21-9",
+      "municipality": "練馬区",
+      "area": "練馬区",
+      "storeId": null,
+      "dmmShopId": "609",
+      "minrepoTag": null,
+      "x": null,
+      "minrepoCheckedAt": null
+    },
+    "dmm:88": {
+      "name": "エスパス日拓新宿歌舞伎町店",
+      "address": "東京都新宿区歌舞伎町1-23-3",
+      "municipality": "新宿区",
+      "area": "新宿",
+      "storeId": "espace-kabukicho",
+      "dmmShopId": "88",
+      "minrepoTag": null,
+      "x": null,
+      "minrepoCheckedAt": null
+    },
+    "dmm:779": {
+      "name": "ビーム高倉",
+      "address": "東京都八王子市高倉町51-11",
+      "municipality": "八王子市",
+      "area": "八王子市",
+      "storeId": null,
+      "dmmShopId": "779",
+      "minrepoTag": null,
+      "x": null,
+      "minrepoCheckedAt": null
+    },
+    "dmm:417": {
+      "name": "ジャンジャンマールゴット南阿佐ヶ谷駅前店",
+      "address": "東京都杉並区成田東5-42-15",
+      "municipality": "杉並区",
+      "area": "杉並区",
+      "storeId": null,
+      "dmmShopId": "417",
+      "minrepoTag": null,
+      "x": null,
+      "minrepoCheckedAt": null
+    },
+    "dmm:663": {
+      "name": "ニュークラウン綾瀬店",
+      "address": "東京都足立区綾瀬4-9-27",
+      "municipality": "足立区",
+      "area": "足立区",
+      "storeId": null,
+      "dmmShopId": "663",
+      "minrepoTag": null,
+      "x": null,
+      "minrepoCheckedAt": null
+    },
+    "dmm:938": {
+      "name": "パチンコ大学",
+      "address": "東京都東村山市栄町2-8-4",
+      "municipality": "東村山市",
+      "area": "東村山市",
+      "storeId": null,
+      "dmmShopId": "938",
+      "minrepoTag": null,
+      "x": null,
+      "minrepoCheckedAt": null
+    },
+    "dmm:1000": {
+      "name": "ゴードン永山店",
+      "address": "東京都多摩市永山1-3-2",
+      "municipality": "多摩市",
+      "area": "多摩市",
+      "storeId": null,
+      "dmmShopId": "1000",
       "minrepoTag": null,
       "x": null,
       "minrepoCheckedAt": null
