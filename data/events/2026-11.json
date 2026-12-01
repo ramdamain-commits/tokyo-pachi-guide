@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "generatedAt": "2026-11-30T06:01:02+09:00",
+  "generatedAt": "2026-12-01T09:00:02+09:00",
   "events": [
     {
       "id": "2026-11-01|dmm:1018|スロパチステーション|スロぱちガール来店PS",
@@ -23393,7 +23393,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23429,7 +23429,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23465,7 +23465,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23501,7 +23501,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23537,7 +23537,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23573,7 +23573,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23609,7 +23609,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23645,7 +23645,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23681,7 +23681,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23717,7 +23717,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23753,7 +23753,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23789,7 +23789,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23825,7 +23825,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23861,7 +23861,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23897,7 +23897,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23933,7 +23933,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {
@@ -23969,7 +23969,7 @@
         "venueSamai",
         "busy"
       ],
-      "frozen": false,
+      "frozen": true,
       "outcome": null,
       "sources": [
         {

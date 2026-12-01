@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "venues": {
     "dmm:721": {
       "name": "ジャラン水元店",
@@ -2100,6 +2100,39 @@
       "dmmShopId": "1000",
       "minrepoTag": null,
       "x": null,
+      "minrepoCheckedAt": null
+    },
+    "dmm:906": {
+      "name": "DIA鶴川",
+      "address": "東京都町田市能ヶ谷1-5-8",
+      "municipality": "町田市",
+      "area": "町田市",
+      "storeId": null,
+      "dmmShopId": "906",
+      "minrepoTag": null,
+      "x": null,
+      "minrepoCheckedAt": null
+    },
+    "dmm:77": {
+      "name": "新宿アラジン",
+      "address": "東京都新宿区西新宿1-19-1",
+      "municipality": "新宿区",
+      "area": "新宿",
+      "storeId": "shinjuku-aladdin",
+      "dmmShopId": "77",
+      "minrepoTag": null,
+      "x": null,
+      "minrepoCheckedAt": null
+    },
+    "dmm:13258": {
+      "name": "楽園町田店",
+      "address": "東京都町田市原町田6-1-6",
+      "municipality": "町田市",
+      "area": "町田",
+      "storeId": "rakuen-machida",
+      "dmmShopId": "13258",
+      "minrepoTag": null,
+      "x": "https://twitter.com/machida_rakuen",
       "minrepoCheckedAt": null
     }
   }
